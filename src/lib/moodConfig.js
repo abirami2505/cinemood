@@ -1,0 +1,45 @@
+export const MOOD_CONFIG = {
+  happy: {
+    label: "Feeling Great",
+    emoji: "😄",
+    description: "Fun, high-energy movies",
+    accent: "amber",
+    genres: [
+      { name: "Action", type: "genre", id: 28 },
+      { name: "Adventure", type: "genre", id: 12 },
+      { name: "Animation", type: "genre", id: 16 },
+      { name: "Comedy", type: "genre", id: 35 },
+      { name: "Family", type: "genre", id: 10751 },
+      { name: "Fantasy", type: "genre", id: 14 },
+      { name: "Music", type: "genre", id: 10402 },
+      { name: "Science Fiction", type: "genre", id: 878 },
+    ],
+  },
+  neutral: {
+    label: "Just Okay",
+    emoji: "😐",
+    description: "Something interesting to pass the time",
+    accent: "sky",
+    genres: [
+      { name: "Crime", type: "genre", id: 80 },
+      { name: "History", type: "genre", id: 36 },
+      { name: "Mystery", type: "genre", id: 9648 },
+      { name: "Thriller", type: "genre", id: 53 },
+      { name: "Western", type: "genre", id: 37 },
+      { name: "Biography", type: "keyword", keyword: "biography" },
+      { name: "Sport", type: "keyword", keyword: "sport" },
+    ],
+  },
+  sad: {
+    label: "Feeling Low",
+    emoji: "😢",
+    description: "Emotional, comforting, or intense movies",
+    accent: "purple",
+    genres: [
+      { name: "Drama", type: "genre", id: 18 },
+      { name: "War", type: "genre", id: 10752 },
+      { name: "Horror", type: "genre", id: 27 },
+      { name: "Disaster", type: "keyword", keyword: "disaster" },
+    ],
+  },
+};
